@@ -1,0 +1,73 @@
+.grades-container {
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.grades-container h2 {
+  text-align: center;
+  color: #333;
+}
+
+.grades-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.grades-table th, .grades-table td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+.grades-table th {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.grades-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.grades-table tr:hover {
+  background-color: #ddd;
+}
+
+/* Grade-specific colors */
+.grade-A {
+  color: green;
+  font-weight: bold;
+}
+
+.grade-B {
+  color: blue;
+  font-weight: bold;
+}
+
+.grade-C {
+  color: orange;
+}
+
+.grade-D {
+  color: #ff6b00;
+}
+
+.grade-F {
+  color: red;
+  font-weight: bold;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .grades-table {
+    font-size: 14px;
+  }
+  
+  .grades-table th, .grades-table td {
+    padding: 8px;
+  }
+}
